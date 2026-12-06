@@ -1,0 +1,58 @@
+{
+  "schema_version": "v1",
+  "project": "GridShift: AI Tactics (BROKEN TEST FIXTURE)",
+  "quest_giver": "Инженер Корсаков",
+  "quests": [
+    {
+      "id": "q_01_cold_boot",
+      "title": "Холодный запуск «Авангарда»",
+      "is_start": true,
+      "is_end": false,
+      "required_item": null,
+      "reward_item": {
+        "id": "item_delta_key",
+        "name": "Калибровочный ключ шлюза «Дельта»"
+      },
+      "next_id": "q_99_missing_node",
+      "goal": "Намеренно сломанный переход на несуществующий узел q_99_missing_node.",
+      "terms_used": [
+        "Терминал «Такт-7»",
+        "Дрон «Авангард-04»",
+        "Квантовый бластер"
+      ]
+    },
+    {
+      "id": "q_01_cold_boot",
+      "title": "Дубликат ID первого квеста",
+      "is_start": false,
+      "is_end": false,
+      "required_item": "item_unknown_card",
+      "reward_item": {
+        "id": "item_vector_dump",
+        "name": "Дамп маршрутизации"
+      },
+      "next_id": "q_03_watchdog_override",
+      "goal": "Намеренно внесённый дубликат id для демонстрации отлова валидатором.",
+      "terms_used": [
+        "Энергопилон"
+      ]
+    },
+    {
+      "id": "q_03_watchdog_override",
+      "title": "Перехват Сторожа-ИИ (недостижимый финал)",
+      "is_start": false,
+      "is_end": true,
+      "required_item": "item_vector_dump",
+      "reward_item": {
+        "id": "item_sector9_root",
+        "name": "Полный доступ к Сектору-9"
+      },
+      "next_id": null,
+      "goal": "Конечный узел, до которого невозможно дойти из-за битого next_id в первом квесте.",
+      "terms_used": [
+        "Сторож-ИИ",
+        "Сектор-9"
+      ]
+    }
+  ]
+}

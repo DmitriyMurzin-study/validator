@@ -1,0 +1,6 @@
+{
+  "name": "GridShift: AI Tactics — Пакет защиты (1227)",
+  "description": "Полный пакет учебных артефактов (01–06), концепт-артов, JSON-графов, Python-валидатора и презентации из 11 слайдов для проекта GridShift: AI Tactics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
